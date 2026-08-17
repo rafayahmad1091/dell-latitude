@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" rx="8" fill="#F8FAFC"/>
+  <!-- Shadow -->
+  <ellipse cx="300" cy="385" rx="120" ry="8" fill="#E2E8F0" opacity="0.5"/>
+  <!-- Side profile - very thin -->
+  <g transform="translate(300,200)">
+    <!-- Screen (thin, angled) -->
+    <rect x="-4" y="-110" width="8" height="200" rx="3" fill="#B8C0CC" transform="rotate(10)"/>
+    <rect x="-2" y="-108" width="4" height="196" rx="1" fill="#CDD3DC" transform="rotate(10)"/>
+    <!-- Base (thin) -->
+    <rect x="-10" y="88" width="20" height="8" rx="2" fill="#B8C0CC"/>
+    <rect x="-10" y="86" width="20" height="5" rx="1.5" fill="#CDD3DC"/>
+    <!-- Port indicators on side -->
+    <rect x="-11" y="92" width="4" height="3" rx="0.5" fill="#666"/>
+    <rect x="-11" y="96" width="4" height="3" rx="0.5" fill="#666"/>
+    <!-- Headphone jack -->
+    <circle cx="-10" cy="100" r="1.5" fill="#555"/>
+  </g>
+  <!-- Dimension callout - height -->
+  <line x1="240" y1="90" x2="240" y2="295" stroke="#0076CE" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="235" y1="90" x2="245" y2="90" stroke="#0076CE" stroke-width="1.5"/>
+  <line x1="235" y1="295" x2="245" y2="295" stroke="#0076CE" stroke-width="1.5"/>
+  <text x="230" y="198" text-anchor="middle" fill="#0076CE" font-family="Inter, sans-serif" font-size="11" font-weight="600" transform="rotate(-90,230,198)">16.9 mm</text>
+  <!-- Thin label -->
+  <rect x="252" y="180" width="80" height="24" rx="12" fill="#0076CE"/>
+  <text x="292" y="196" text-anchor="middle" fill="white" font-family="Inter, sans-serif" font-size="11" font-weight="700">Ultra-Thin</text>
+  <!-- Label -->
+  <text x="300" y="420" text-anchor="middle" fill="#94A3B8" font-family="Inter, sans-serif" font-size="13" font-weight="500">SIDE VIEW</text>
+</svg>

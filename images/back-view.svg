@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" rx="8" fill="#F8FAFC"/>
+  <!-- Shadow -->
+  <ellipse cx="300" cy="378" rx="180" ry="10" fill="#E2E8F0" opacity="0.5"/>
+  <!-- Back of screen -->
+  <rect x="150" y="95" width="300" height="190" rx="8" fill="#B8C0CC"/>
+  <rect x="150" y="95" width="300" height="190" rx="8" fill="url(#backGrad)"/>
+  <!-- Dell Logo on back -->
+  <circle cx="300" cy="190" r="28" fill="none" stroke="#8892A0" stroke-width="2"/>
+  <text x="300" y="196" text-anchor="middle" fill="#8892A0" font-family="Inter, sans-serif" font-size="16" font-weight="700">DELL</text>
+  <!-- Hinge -->
+  <rect x="160" y="283" width="280" height="6" rx="2" fill="#A0A8B4"/>
+  <!-- Base bottom -->
+  <rect x="155" y="288" width="290" height="8" rx="2" fill="#9CA3AF"/>
+  <!-- Ventilation slots -->
+  <g fill="#9CA3AF" opacity="0.3">
+    <rect x="200" y="292" width="200" height="1.5" rx="0.5"/>
+    <rect x="210" y="295" width="180" height="1.5" rx="0.5"/>
+  </g>
+  <!-- Label -->
+  <text x="300" y="420" text-anchor="middle" fill="#94A3B8" font-family="Inter, sans-serif" font-size="13" font-weight="500">BACK VIEW</text>
+  <defs>
+    <linearGradient id="backGrad" x1="150" y1="95" x2="450" y2="285">
+      <stop offset="0" stop-color="#C8CED6"/>
+      <stop offset="0.5" stop-color="#B8C0CC"/>
+      <stop offset="1" stop-color="#A8B0BC"/>
+    </linearGradient>
+  </defs>
+</svg>

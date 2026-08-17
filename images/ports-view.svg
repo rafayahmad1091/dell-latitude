@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" rx="8" fill="#F8FAFC"/>
+  <!-- Side panel showing ports -->
+  <g transform="translate(180,80)">
+    <!-- Laptop side body -->
+    <rect x="0" y="0" width="34" height="280" rx="4" fill="#C8CED6"/>
+    <rect x="0" y="0" width="34" height="280" rx="4" fill="url(#portGrad)"/>
+    
+    <!-- USB-C Port 1 -->
+    <rect x="6" y="30" width="22" height="10" rx="3" fill="#555"/>
+    <rect x="8" y="32" width="18" height="6" rx="2" fill="#333"/>
+    <text x="44" y="38" fill="#0076CE" font-family="Inter, sans-serif" font-size="11" font-weight="600">USB 4.0 Type-C</text>
+    <text x="44" y="50" fill="#94A3B8" font-family="Inter, sans-serif" font-size="9">DisplayPort 2.1 + PD</text>
+    
+    <!-- USB-C Port 2 -->
+    <rect x="6" y="60" width="22" height="10" rx="3" fill="#555"/>
+    <rect x="8" y="62" width="18" height="6" rx="2" fill="#333"/>
+    <text x="44" y="68" fill="#0076CE" font-family="Inter, sans-serif" font-size="11" font-weight="600">USB 4.0 Type-C</text>
+    <text x="44" y="80" fill="#94A3B8" font-family="Inter, sans-serif" font-size="9">DisplayPort 2.1 + PD</text>
+    
+    <!-- Divider -->
+    <line x1="4" y1="100" x2="30" y2="100" stroke="#A0A8B4" stroke-width="0.5"/>
+    
+    <!-- USB-A Port 1 -->
+    <rect x="4" y="115" width="26" height="12" rx="2" fill="#555"/>
+    <rect x="6" y="117" width="22" height="8" rx="1" fill="#333"/>
+    <rect x="10" y="119" width="10" height="4" rx="0.5" fill="#F5A623"/>
+    <text x="44" y="124" fill="#0076CE" font-family="Inter, sans-serif" font-size="11" font-weight="600">USB 3.2 Gen 1</text>
+    <text x="44" y="136" fill="#94A3B8" font-family="Inter, sans-serif" font-size="9">Type-A, PowerShare</text>
+    
+    <!-- Divider -->
+    <line x1="4" y1="155" x2="30" y2="155" stroke="#A0A8B4" stroke-width="0.5"/>
+    
+    <!-- HDMI -->
+    <rect x="3" y="170" width="28" height="11" rx="2" fill="#555"/>
+    <rect x="5" y="172" width="24" height="7" rx="1" fill="#333"/>
+    <text x="44" y="179" fill="#0076CE" font-family="Inter, sans-serif" font-size="11" font-weight="600">HDMI 2.1</text>
+    <text x="44" y="191" fill="#94A3B8" font-family="Inter, sans-serif" font-size="9">4K@120Hz output</text>
+    
+    <!-- Divider -->
+    <line x1="4" y1="210" x2="30" y2="210" stroke="#A0A8B4" stroke-width="0.5"/>
+    
+    <!-- Audio Jack -->
+    <circle cx="17" cy="228" r="6" fill="#555"/>
+    <circle cx="17" cy="228" r="4" fill="#333"/>
+    <text x="44" y="232" fill="#0076CE" font-family="Inter, sans-serif" font-size="11" font-weight="600">3.5mm Audio</text>
+    <text x="44" y="244" fill="#94A3B8" font-family="Inter, sans-serif" font-size="9">Headphone/Mic combo</text>
+    
+    <!-- MicroSD -->
+    <rect x="8" y="260" width="18" height="5" rx="1" fill="#555"/>
+    <rect x="10" y="261" width="14" height="3" rx="0.5" fill="#333"/>
+    <text x="44" y="266" fill="#0076CE" font-family="Inter, sans-serif" font-size="11" font-weight="600">MicroSD Slot</text>
+  </g>
+  <!-- Label -->
+  <text x="300" y="420" text-anchor="middle" fill="#94A3B8" font-family="Inter, sans-serif" font-size="13" font-weight="500">PORTS VIEW</text>
+  <defs>
+    <linearGradient id="portGrad" x1="0" y1="0" x2="34" y2="0">
+      <stop offset="0" stop-color="#B0B8C4"/>
+      <stop offset="1" stop-color="#C8CED6"/>
+    </linearGradient>
+  </defs>
+</svg>
